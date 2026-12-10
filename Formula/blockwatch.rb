@@ -1,25 +1,25 @@
 class Blockwatch < Formula
   desc "Language agnostic linter that keeps your code and documentation in sync and valid"
   homepage "https://blockwatch.sh"
-  version "0.23.2"
+  version "0.23.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.2/blockwatch-aarch64-apple-darwin.tar.xz"
-      sha256 "bf42bd315d294fbcfac0f86a0ffbe65b5c699d39e7016c5a2fc6d442f0fcccfc"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.3/blockwatch-aarch64-apple-darwin.tar.xz"
+      sha256 "4b639d4214595f155e368c3e342174dde3954e10bbfda00c63c7c6f3b3596c9f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.2/blockwatch-x86_64-apple-darwin.tar.xz"
-      sha256 "2da4a821ee91dd067cdabeb1651fb8a23934153384a8f6a8829f84218b2faddd"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.3/blockwatch-x86_64-apple-darwin.tar.xz"
+      sha256 "271d96228f3a813777c1e0ceede4c94a93cb8e21d3077efa74c145a50f28dfb3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.2/blockwatch-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f760809cc4fd8b3d7d5753ba441a321a0778233e4c924bbbe8626987d7d61f7d"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.3/blockwatch-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8d3305b9ba00997cd3d7eab790b1678fa2016496aa343b21e9534a5153af051d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.2/blockwatch-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ab20759689f72f5991fe2033de31a23bde478f6b9c13ef76b429c4ab0180e6d4"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.3/blockwatch-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c76030676a6be9927905344cc1e9b8b27db0701316ad99e1b1ccc5ec9f559638"
     end
   end
   license "MIT"
