@@ -1,25 +1,25 @@
 class Blockwatch < Formula
-  desc "Language agnostic linter that keeps your code and documentation in sync and valid"
+  desc "Cross-file drift checker and codebase hygiene linter that keeps code, configs, and documentation in sync"
   homepage "https://blockwatch.sh"
-  version "0.23.4"
+  version "0.24.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.4/blockwatch-aarch64-apple-darwin.tar.xz"
-      sha256 "4ec1ba3c26991aae2b22ee726469d34724651ebc918b3e91631b13144ecd3a2e"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.24.0/blockwatch-aarch64-apple-darwin.tar.xz"
+      sha256 "e8dc6dd30974ce8078fd6d22db82768aa794c30bfc6f017de62256c329184e9c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.4/blockwatch-x86_64-apple-darwin.tar.xz"
-      sha256 "3748aa769f7fe8ad1b2a5c69013782dfda670f930c41b1d5bd2fcec25c35f99c"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.24.0/blockwatch-x86_64-apple-darwin.tar.xz"
+      sha256 "9fbf9159cdbe5e84b26664fdc13630cb3e00b954077d81ded812381c415cf2d1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.4/blockwatch-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5fedc7c5cce85ca2f5cbdca58c7ec30c2ab055f9032e86b4679ab1b3edda5e94"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.24.0/blockwatch-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "057ccc3c15a146875438794216b42c78ea5951940a8f25b2d07e204464f91bd2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mennanov/blockwatch/releases/download/v0.23.4/blockwatch-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4cedf6d4999d2142f71f510f339f3039ff4c66574d35d377dfe81a0f687144b9"
+      url "https://github.com/mennanov/blockwatch/releases/download/v0.24.0/blockwatch-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "818cb6fa8e27d17e0df20cd62fe00fddeb1bdb46e0a8ba25cf61ea481c88c698"
     end
   end
   license "MIT"
